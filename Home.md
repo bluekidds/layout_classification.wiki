@@ -20,6 +20,16 @@ response = requests.post(
 
 ![image](https://user-images.githubusercontent.com/358454/194758635-a572febb-3577-45c5-98e6-0f893824b94a.png)
 
+### Pressure Testing
+
+Use Locust, 
+
+```=sh
+locust -f app/locust_test.py
+```
+![image](https://user-images.githubusercontent.com/358454/194760488-241a7d9a-46c6-4bb8-bec4-eb3062228695.png)
+
+Setup your desired testing environment
 
 ### Model Specific API
 
