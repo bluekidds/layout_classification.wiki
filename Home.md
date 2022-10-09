@@ -3,6 +3,24 @@
 OpenAPI Documentation: YOUR_ADDRESS:8000/
 Frontend API Testing Page: YOUR_ADDRESS::8501/
 
+
+### Test The API
+
+The encoded_string is the encoded base64 image read by PIL.Image
+
+Using requests:
+```=python
+response = requests.post(
+    url="http://localhost:8000/v1/models/layout/predict",
+    json={
+        "data": encoded_string.decode("utf-8")
+    },
+)
+```
+
+![image](https://user-images.githubusercontent.com/358454/194758635-a572febb-3577-45c5-98e6-0f893824b94a.png)
+
+
 ### Model Specific API
 
 ![image](https://user-images.githubusercontent.com/358454/194758190-c9e157f5-97ea-478b-b320-f4525427eec8.png)
