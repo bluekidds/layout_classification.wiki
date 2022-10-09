@@ -111,3 +111,7 @@ Options:
                                   False]
   --help                          Show this message and exit.
 ```
+
+## GPU Docker Installation
+
+Refer to https://medium.com/@correspond.shashank/run-detectron2-inside-docker-container-6b5956192bb2
