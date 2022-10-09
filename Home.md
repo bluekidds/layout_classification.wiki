@@ -1,5 +1,8 @@
 ## Layout Detection API
 
+OpenAPI Documentation: YOUR_ADDRESS:8000/
+Frontend API Testing Page: YOUR_ADDRESS::8501/
+
 ### Model Specific API
 
 ![image](https://user-images.githubusercontent.com/358454/194758190-c9e157f5-97ea-478b-b320-f4525427eec8.png)
